@@ -15,6 +15,7 @@ herdr = "latest"
 "github:tomasz-tomczyk/crit" = "latest"
 "npm:@immich/cli" = "latest"
 fzf = "latest"
+"npm:cf" = "latest"
 
 [tools."npm:vercel"]
 version = "latest"
