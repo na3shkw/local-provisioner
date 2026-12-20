@@ -5,8 +5,8 @@
   become: true
 
   vars:
-    user_name: "{{ ansible_facts['user_id'] }}"
-    user_home: "/home/{{ ansible_facts['user_id'] }}"
+    user_name: "{{ lookup('ansible.builtin.env', 'USER') }}"
+    user_home: "/home/{{ user_name }}"
     keyrings_dir: /etc/apt/keyrings
 
   tasks:
@@ -58,6 +58,7 @@
           - dnsutils
           - expect
           - ffmpeg
+          - fonts-noto-cjk
           - gnupg
           - jq
           - libkrb5-dev

@@ -37,3 +37,14 @@ if [ "$expected" != "$actual" ]; then
 fi
 echo "vercel@$v integrity OK" >&2
 '''
+
+[tools."npm:@playwright/cli"]
+version = "latest"
+# ブラウザと依存パッケージをインストールする
+postinstall = '''
+set -eu
+cli="$MISE_TOOL_INSTALL_PATH/node_modules/.bin/playwright-cli"
+for b in chromium webkit; do
+  "$cli" install-browser "$b" --with-deps
+done
+'''
