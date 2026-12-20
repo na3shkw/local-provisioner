@@ -16,6 +16,7 @@ herdr = "latest"
 "npm:@immich/cli" = "latest"
 fzf = "latest"
 "npm:cf" = "latest"
+"github:reolink/reolink-cli" = "latest"
 
 [tools."npm:vercel"]
 version = "latest"
